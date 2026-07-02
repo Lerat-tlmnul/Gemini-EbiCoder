@@ -42,7 +42,7 @@ Gemma Coder Ebi Version is released as **Open Source**, allowing developers, res
 
 You can download the model here:
 
-**Download:** (https://www.transfernow.net/dl/Ebi-Gemma4-1)
+**Download:** https://www.transfernow.net/dl/Ebi-Gemma4-1
 
 ## License
 
